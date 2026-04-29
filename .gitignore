@@ -1,0 +1,9 @@
+.env
+*.db
+__pycache__/
+*.py[cod]
+*.session
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
